@@ -20,6 +20,7 @@
 | [0354-russian-doll-envelopes](https://github.com/shalini47ch/Top-75-Hard/tree/master/0354-russian-doll-envelopes) |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/shalini47ch/Top-75-Hard/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/shalini47ch/Top-75-Hard/tree/master/2251-number-of-flowers-in-full-bloom) |
+| [2294-partition-array-such-that-maximum-difference-is-k](https://github.com/shalini47ch/Top-75-Hard/tree/master/2294-partition-array-such-that-maximum-difference-is-k) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -249,6 +250,7 @@
 | ------- |
 | [0354-russian-doll-envelopes](https://github.com/shalini47ch/Top-75-Hard/tree/master/0354-russian-doll-envelopes) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/shalini47ch/Top-75-Hard/tree/master/2251-number-of-flowers-in-full-bloom) |
+| [2294-partition-array-such-that-maximum-difference-is-k](https://github.com/shalini47ch/Top-75-Hard/tree/master/2294-partition-array-such-that-maximum-difference-is-k) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -257,6 +259,7 @@
 |  |
 | ------- |
 | [0045-jump-game-ii](https://github.com/shalini47ch/Top-75-Hard/tree/master/0045-jump-game-ii) |
+| [2294-partition-array-such-that-maximum-difference-is-k](https://github.com/shalini47ch/Top-75-Hard/tree/master/2294-partition-array-such-that-maximum-difference-is-k) |
 ## Topological Sort
 |  |
 | ------- |
