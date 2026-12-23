@@ -19,6 +19,7 @@
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/shalini47ch/Top-75-Hard/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0354-russian-doll-envelopes](https://github.com/shalini47ch/Top-75-Hard/tree/master/0354-russian-doll-envelopes) |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/shalini47ch/Top-75-Hard/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
+| [2251-number-of-flowers-in-full-bloom](https://github.com/shalini47ch/Top-75-Hard/tree/master/2251-number-of-flowers-in-full-bloom) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -63,6 +64,7 @@
 | [0140-word-break-ii](https://github.com/shalini47ch/Top-75-Hard/tree/master/0140-word-break-ii) |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/shalini47ch/Top-75-Hard/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
 | [0432-all-oone-data-structure](https://github.com/shalini47ch/Top-75-Hard/tree/master/0432-all-oone-data-structure) |
+| [2251-number-of-flowers-in-full-bloom](https://github.com/shalini47ch/Top-75-Hard/tree/master/2251-number-of-flowers-in-full-bloom) |
 ## String
 |  |
 | ------- |
@@ -241,10 +243,12 @@
 |  |
 | ------- |
 | [0354-russian-doll-envelopes](https://github.com/shalini47ch/Top-75-Hard/tree/master/0354-russian-doll-envelopes) |
+| [2251-number-of-flowers-in-full-bloom](https://github.com/shalini47ch/Top-75-Hard/tree/master/2251-number-of-flowers-in-full-bloom) |
 ## Sorting
 |  |
 | ------- |
 | [0354-russian-doll-envelopes](https://github.com/shalini47ch/Top-75-Hard/tree/master/0354-russian-doll-envelopes) |
+| [2251-number-of-flowers-in-full-bloom](https://github.com/shalini47ch/Top-75-Hard/tree/master/2251-number-of-flowers-in-full-bloom) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -269,4 +273,12 @@
 |  |
 | ------- |
 | [0938-range-sum-of-bst](https://github.com/shalini47ch/Top-75-Hard/tree/master/0938-range-sum-of-bst) |
+## Prefix Sum
+|  |
+| ------- |
+| [2251-number-of-flowers-in-full-bloom](https://github.com/shalini47ch/Top-75-Hard/tree/master/2251-number-of-flowers-in-full-bloom) |
+## Ordered Set
+|  |
+| ------- |
+| [2251-number-of-flowers-in-full-bloom](https://github.com/shalini47ch/Top-75-Hard/tree/master/2251-number-of-flowers-in-full-bloom) |
 <!---LeetCode Topics End-->
